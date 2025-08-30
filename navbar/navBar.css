@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+}
+/* Desktop Css */
+.navBar {
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: space-between;
+  height: 100px;
+  padding: 0 40px;
+  align-items: center;
+  border-bottom: 1px solid #dee2e6;
+}
+/* Css for logo */
+.navBar .navLeft a img {
+  height: 80px;
+  width: auto;
+}
+/* navMiddle */
+
+/* NavBar links contain navItems */
+.navBar-links {
+  display: flex;
+  justify-content: space-evenly;
+  list-style: none;
+  gap: 30px;
+}
+
+/* Nav reference links  */
+.navBar-links li a {
+  color: #343a40;
+  text-decoration: none;
+  position: relative;
+}
+
+/* hover effects on anchor */
+.navbar-links li a::before,
+.navBar-links li a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #007bff;
+  transition: width 0.3s ease-in-out;
+}
+
+.navBar-links li a:hover::after {
+  width: 100%;
+}
+
+/* navRight */
+.userProfile {
+  border-radius: 50%;
+  overflow: hidden;
+  width: 50px;
+  height: 50px;
+}
+
+.userProfile img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
